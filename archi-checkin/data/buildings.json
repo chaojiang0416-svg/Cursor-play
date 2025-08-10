@@ -1,0 +1,22 @@
+[
+  { "id": "eiffel_tower", "name": "埃菲尔铁塔", "city": "巴黎", "country": "法国", "lat": 48.85837, "lng": 2.294481, "radius_m": 200 },
+  { "id": "louvre", "name": "卢浮宫", "city": "巴黎", "country": "法国", "lat": 48.860611, "lng": 2.337644, "radius_m": 200 },
+  { "id": "notre_dame", "name": "巴黎圣母院", "city": "巴黎", "country": "法国", "lat": 48.853, "lng": 2.3499, "radius_m": 200 },
+  { "id": "colosseum", "name": "罗马斗兽场", "city": "罗马", "country": "意大利", "lat": 41.8902, "lng": 12.4922, "radius_m": 200 },
+  { "id": "sagrada_familia", "name": "圣家堂", "city": "巴塞罗那", "country": "西班牙", "lat": 41.4036, "lng": 2.1744, "radius_m": 200 },
+  { "id": "big_ben", "name": "大本钟", "city": "伦敦", "country": "英国", "lat": 51.5007, "lng": -0.1246, "radius_m": 200 },
+  { "id": "sydney_opera", "name": "悉尼歌剧院", "city": "悉尼", "country": "澳大利亚", "lat": -33.8568, "lng": 151.2153, "radius_m": 250 },
+  { "id": "burj_khalifa", "name": "哈利法塔", "city": "迪拜", "country": "阿联酋", "lat": 25.1972, "lng": 55.2744, "radius_m": 250 },
+  { "id": "taj_mahal", "name": "泰姬陵", "city": "阿格拉", "country": "印度", "lat": 27.1751, "lng": 78.0421, "radius_m": 300 },
+  { "id": "statue_of_liberty", "name": "自由女神像", "city": "纽约", "country": "美国", "lat": 40.6892, "lng": -74.0445, "radius_m": 300 },
+  { "id": "christ_redeemer", "name": "基督像", "city": "里约热内卢", "country": "巴西", "lat": -22.9519, "lng": -43.2105, "radius_m": 300 },
+  { "id": "giza_pyramids", "name": "吉萨金字塔群", "city": "吉萨", "country": "埃及", "lat": 29.9792, "lng": 31.1342, "radius_m": 400 },
+  { "id": "forbidden_city", "name": "故宫博物院", "city": "北京", "country": "中国", "lat": 39.9163, "lng": 116.3971, "radius_m": 300 },
+  { "id": "tokyo_tower", "name": "东京塔", "city": "东京", "country": "日本", "lat": 35.6586, "lng": 139.7454, "radius_m": 200 },
+  { "id": "marina_bay_sands", "name": "滨海湾金沙", "city": "新加坡", "country": "新加坡", "lat": 1.2834, "lng": 103.8607, "radius_m": 250 },
+  { "id": "cn_tower", "name": "加拿大国家电视塔", "city": "多伦多", "country": "加拿大", "lat": 43.6426, "lng": -79.3871, "radius_m": 250 },
+  { "id": "golden_gate", "name": "金门大桥", "city": "旧金山", "country": "美国", "lat": 37.8199, "lng": -122.4783, "radius_m": 400 },
+  { "id": "brandenburg_gate", "name": "勃兰登堡门", "city": "柏林", "country": "德国", "lat": 52.5163, "lng": 13.3777, "radius_m": 200 },
+  { "id": "acropolis", "name": "雅典卫城帕台农神庙", "city": "雅典", "country": "希腊", "lat": 37.9715, "lng": 23.7267, "radius_m": 300 },
+  { "id": "hagia_sophia", "name": "圣索菲亚大教堂", "city": "伊斯坦布尔", "country": "土耳其", "lat": 41.0086, "lng": 28.9802, "radius_m": 250 }
+]
