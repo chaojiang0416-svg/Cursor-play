@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>ArchiCheckin · 全球建筑打卡</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="logo">🏛️</span>
+      <span class="title">ArchiCheckin</span>
+    </div>
+    <div class="subtitle">全球建筑打卡 · 探索、收藏与解锁权益</div>
+  </header>
+
+  <nav class="tabbar">
+    <button class="tab-button active" data-target="#map-section">地图</button>
+    <button class="tab-button" data-target="#camera-section">打卡</button>
+    <button class="tab-button" data-target="#collection-section">我的</button>
+  </nav>
+
+  <main class="content">
+    <section id="map-section" class="tab-section active">
+      <div id="map"></div>
+      <div class="map-actions">
+        <button id="locateMeBtn" class="primary">定位到我</button>
+        <button id="nearbyCheckinBtn" class="secondary">就近打卡</button>
+      </div>
+      <div id="mapHint" class="hint"></div>
+    </section>
+
+    <section id="camera-section" class="tab-section">
+      <div class="camera-container">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+        <div class="camera-actions">
+          <button id="startCameraBtn" class="primary">开启相机</button>
+          <button id="captureBtn" class="primary" disabled>拍照打卡</button>
+          <label for="fileInput" class="secondary">或上传照片</label>
+          <input id="fileInput" type="file" accept="image/*;capture=camera" />
+        </div>
+        <div id="cameraHint" class="hint">为提升准确率，请对准建筑主体拍摄。识别在 Demo 中为模拟。</div>
+      </div>
+    </section>
+
+    <section id="collection-section" class="tab-section">
+      <div class="stats">
+        <div class="stat-item">
+          <div id="totalCheckins" class="stat-value">0</div>
+          <div class="stat-label">打卡总数</div>
+        </div>
+        <div class="stat-item">
+          <div id="citiesCount" class="stat-value">0</div>
+          <div class="stat-label">城市</div>
+        </div>
+        <div class="stat-item">
+          <div id="countriesCount" class="stat-value">0</div>
+          <div class="stat-label">国家/地区</div>
+        </div>
+      </div>
+
+      <h3 class="section-title">已收藏卡片</h3>
+      <div id="cardsGrid" class="grid"></div>
+
+      <h3 class="section-title">成就与权益</h3>
+      <ul id="achievements" class="achievements"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>Demo 仅用于产品原型展示 · 识别模块为模拟 · 位置基于浏览器地理定位</div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
